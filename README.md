@@ -11,6 +11,10 @@ I am looking for cloud and network security roles and am open to relocating to A
 | Project | Outcome | Main tools |
 |---|---|---|
 | [Palo Alto enterprise edge with HA](https://github.com/saifan404/paloalto-enterprise-edge-ha) | Active/passive HA internet edge for a fictional company, with a zero-downtime cutover runbook (lab in progress) | PAN-OS 11.1, App-ID, NAT, User-ID, SSL decryption, PNETLab |
+| [Firewall SIEM with Wazuh](https://github.com/saifan404/firewall-siem-wazuh-detections) | Palo Alto, FortiGate, Windows and Linux logs in Wazuh with 8 MITRE ATT&CK-mapped detections and Sigma twins, tested in CI against the real Wazuh engine (lab in progress) | Wazuh 4.14, Sigma, MITRE ATT&CK, PAN-OS, FortiOS, GitHub Actions |
+| [PAN-OS policy audit tool](https://github.com/saifan404/panos-policy-audit) | Python tool that flags risky Palo Alto security rules and writes Excel and Markdown reports | Python, PAN-OS XML API, pytest, GitHub Actions |
+| [Check Point to Palo Alto migration](https://github.com/saifan404/checkpoint-to-paloalto-migration) | Python converter from Check Point exports to PAN-OS set commands, with a parity-test plan (lab in progress) | Python, Check Point R81.20, PAN-OS 11.1, pytest |
+| [FortiGate SD-WAN and IPsec to Palo Alto](https://github.com/saifan404/fortigate-sdwan-ipsec-interop) | Dual-ISP SD-WAN branch with route-based IPsec to a Palo Alto HQ and scripted failover tests (lab in progress) | FortiOS 6.4, SD-WAN, IKEv2, PAN-OS 11.1, tc netem |
 
 ## Certifications
 
